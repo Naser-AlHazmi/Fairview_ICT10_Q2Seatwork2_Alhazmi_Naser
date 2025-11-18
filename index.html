@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+    <meta charset="utf-8" />
+
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+
+    <title>Student Grade Collector</title>
+
+    <link rel="stylesheet" href="https://pyscript.net/releases/2025.8.1/core.css" />
+
+    <script type="module" src="https://pyscript.net/releases/2025.8.1/core.js"></script>
+
+     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+    <style>
+
+        body {
+
+            background-image: linear-gradient(#323232, #ffffff); 
+            
+            background-repeat: no-repeat; 
+            
+            background-size: cover;
+
+            font-style: italic;
+
+        }
+
+        .container {
+
+            max-width: 600px;
+
+            margin-top: 50px;
+
+            padding: 20px;
+
+            border: 1px solid #ccc;
+
+            border-radius: 10px;
+
+            background-color: #323232;
+
+        }
+
+        .form-control {
+            width: 100%;
+            box-sizing: border-box;
+        }
+
+        label {
+
+            color: #ffffff;
+
+        }
+
+        h1, h5 {
+
+            color: #ffffff;
+
+        }
+
+        .bck1 {
+
+            background-color: #310092; 
+
+            padding: 10px;
+
+            border-radius: 5px;
+
+            margin-top: 20px;
+
+        }
+
+        .bck2 {
+
+            background-color: #b1b1b1; 
+
+            padding: 10px;
+
+            border-radius: 5px;
+
+            margin-top: 20px;
+
+        }
+
+        .bck3 {
+
+            background-color: #310092; 
+
+            padding: 10px;
+
+            border-radius: 5px;
+
+            margin-top: 20px;
+
+        }
+
+    </style>
+
+</head>
+
+<body class="container mt-4"> 
+    
+    <script type="py" src="Main.py"></script>
+
+    <div class="container">
+
+        <h1 class="text-center">Student Grade Collector</h1> 
+
+        <br><br>
+
+        <form>
+
+            <h5 class="text-center">Student Information</h5>
+
+            <label for="name" class="form-label">Student Name:</label>
+
+            <input type="text" id="name" class="form-control mb-3"> <!-- Gets the student's name  -->
+
+            <br><br>
+
+            <label for="grade" class="form-label">Grade Level:</label>
+
+            <input type="number" id="grade" class="form-control mb-3"> <!-- Gets the atudent's grade  -->
+
+            <br><br>
+
+            <h5 class="text-center">Gradings</h5>
+
+            <div class="row">
+ 
+                <div class="col-md-6 text-center">
+ 
+                    <label for="subject1" class="form-label">Science:</label>
+ 
+                    <input type="number" id="subject1" class="form-control"> <!-- Gets the grade for Science -->
+ 
+                </div>
+ 
+                <div class="col-md-6 text-center">
+ 
+                    <label for="subject2" class="form-label">Math:</label>
+ 
+                    <input type="number" id="subject2" class="form-control"> <!-- Gets the grade for Math -->
+ 
+                </div>
+ 
+            </div>
+
+            <div class="row">
+ 
+                <div class="col-md-6 text-center">
+ 
+                    <label for="subject3" class="form-label">English:</label>
+ 
+                    <input type="number" id="subject3" class="form-control"> <!-- Gets the grade for English -->
+ 
+                </div>
+ 
+                <div class="col-md-6 text-center">
+ 
+                    <label for="subject4" class="form-label">Filipino:</label>
+ 
+                    <input type="number" id="subject4" class="form-control"> <!-- Gets the grade for Filipino -->
+ 
+                </div>
+ 
+            </div>
+
+ 
+            <div class="row">
+ 
+                <div class="col-md-6 text-center">
+ 
+                    <label for="subject5" class="form-label">ICT:</label>
+ 
+                    <input type="number" id="subject5" class="form-control"> <!-- Gets the grade for ICT  -->
+ 
+                </div>
+ 
+                <div class="col-md-6 text-center">
+ 
+                    <label for="subject6" class="form-label">PE:</label>
+ 
+                    <input type="number" id="subject6" class="form-control"> <!-- Gets the grade for PE  -->
+ 
+                </div>
+ 
+            </div>
+
+        </form>
+
+        <br><br>
+
+        <center>
+
+            <button id="submitBtn" class="btn btn-primary mt-3" py-click="Cal">Calculate GWA</button> <!-- Button to trigger the calculation -->
+
+        </center>
+
+        <div class="container"> <!-- The divs bellow are used to display the information from Main.py  -->
+
+            <div class="bck1">
+
+                <div id="output1" class="mt-4 text-white"></div>
+
+                <div id="output1.5" class="mt-4 text-white"></div>
+
+            </div>
+
+            <div class="bck2">
+
+                <div id="output2" class="mt-4 text-white"></div>
+
+                <div id="output3" class="mt-4 text-white"></div>
+
+                <div id="output4" class="mt-4 text-white"></div>
+
+                <div id="output5" class="mt-4 text-white"></div>
+
+                <div id="output6" class="mt-4 text-white"></div>
+
+                <div id="output7" class="mt-4 text-white"></div>
+
+            </div>
+
+            <div class="bck3">
+
+                <div id="output8" class="mt-4 text-white"></div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</body>
+
+</html>
